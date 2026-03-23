@@ -4,9 +4,6 @@ import re
 import difflib
 from datetime import date, datetime, timedelta
 
-import requests
-from bs4 import BeautifulSoup
-
 # =========================
 # PAGE SETUP
 # =========================
